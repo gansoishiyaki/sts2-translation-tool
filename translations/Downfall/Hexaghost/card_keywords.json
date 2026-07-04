@@ -1,0 +1,8 @@
+{
+  "HEXAGHOST-ADVANCE.description": "次のゴーストフレイムへ移動する。移動先のゴーストフレイムは[gold]消火[/gold]される。",
+  "HEXAGHOST-ADVANCE.title": "前進",
+  "HEXAGHOST-AFTERLIFE.description": "このカードが[gold]廃棄[/gold]された時にも、水色の効果が発動する。",
+  "HEXAGHOST-AFTERLIFE.title": "死後",
+  "HEXAGHOST-RETRACT.description": "前のゴーストフレイムへ移動する。移動先のゴーストフレイムは[gold]消火[/gold]される。",
+  "HEXAGHOST-RETRACT.title": "後退"
+}

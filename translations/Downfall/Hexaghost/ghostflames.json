@@ -1,0 +1,10 @@
+{
+  "HEXAGHOST-BOLSTERING_GHOSTFLAME.description": "この上で[gold]パワー[/gold]を[blue]1[/blue]枚プレイすると[gold]点火[/gold]する。\n[blue]4[/blue][gold]ブロック[/gold]と[blue]1[/blue][gold]筋力[/gold]を得る。",
+  "HEXAGHOST-BOLSTERING_GHOSTFLAME.title": "強化のゴーストフレイム",
+  "HEXAGHOST-CRUSHING_GHOSTFLAME.description": "この上で[gold]スキル[/gold]を[blue]2[/blue]枚プレイすると[gold]点火[/gold]する。\nランダムな敵に[blue]3[/blue]ダメージを2回与える。",
+  "HEXAGHOST-CRUSHING_GHOSTFLAME.title": "粉砕のゴーストフレイム",
+  "HEXAGHOST-INFERNO_GHOSTFLAME.description": "この上で[gold]エナジー[/gold]を[blue]3[/blue]消費すると[gold]点火[/gold]する。\n[gold]点火[/gold]したゴーストフレイム1つにつき、ランダムな敵に[blue]4[/blue]ダメージを与える。\nすべてのゴーストフレイムが[gold]点火[/gold]している場合、[blue]2[/blue][gold]火勢[/gold]を得る。\n他のゴーストフレイムを[gold]消火[/gold]する。\nターン終了時、自身を[gold]消火[/gold]する。",
+  "HEXAGHOST-INFERNO_GHOSTFLAME.title": "煉獄のゴーストフレイム",
+  "HEXAGHOST-SEARING_GHOSTFLAME.description": "この上でアタックを[blue]2[/blue]枚プレイすると[gold]点火[/gold]する。\nランダムな敵に[blue]3[/blue][gold]魂炎[/gold]を2回与える。",
+  "HEXAGHOST-SEARING_GHOSTFLAME.title": "灼熱のゴーストフレイム"
+}

@@ -8,19 +8,21 @@
 - Hermit `relics.json`: 42キーを翻訳し、workとWorkshop PCKへ適用済み。
 - Hermitの翻訳済み8ファイル（168キー）をWorkshop PCKへ反映済み。
 - patchは、翻訳原本が存在する複数の日本語JSONを一括反映できる。
+- Hexaghost: カード説明100/100件、キーワード6キー、ゴーストフレイム8キーを翻訳・検証済み。
 - 環境固有の絶対パスは、Git管理外の `LOCAL_PATHS.md` に記録済み。
 
 ## 次にやること
 
-1. Hermit `powers.json`（90キー）を翻訳する。
-2. Hermit `ancients.json`（111キー）を翻訳する。
-3. 進捗ドキュメントを更新する。
-4. ゲーム内で用語と表示崩れを確認する。
+1. Hexaghostのpowers・relics・characters等を翻訳する。
+3. Hermit `powers.json`（90キー）と`ancients.json`（111キー）を翻訳する。
+4. 進捗ドキュメントを更新する。
+5. ゲーム内で用語と表示崩れを確認する。
 
 ## 再開コマンド
 
 ```powershell
-./tools/Apply-Translations.ps1 -Character Hermit -File powers
+./tools/Apply-Translations.ps1 -Character Hexaghost -File card_keywords
+./tools/Apply-Translations.ps1 -Character Hexaghost -File ghostflames
 ./tools/Update-TranslationDocs.ps1
 ```
 
@@ -32,3 +34,13 @@
 - Vigor: 活力
 - Concentrate / Concentration: 集中
 - 二人称の「あなた」は原則省略する。
+
+### Hexaghost
+
+- Advance: 前進
+- Retract: 後退
+- Afterlife: 死後
+- Soulburn: 魂炎
+- Intensity: 火勢
+- Ghostflame: ゴーストフレイム
+- Ignite / Extinguish: 点火 / 消火

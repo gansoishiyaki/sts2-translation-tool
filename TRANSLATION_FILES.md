@@ -1,6 +1,6 @@
 # 翻訳対象ファイル一覧
 
-最終集計: 2026-07-05 06:10 +09:00
+最終集計: 2026-07-05 07:02 +09:00
 対象: `mods/Downfall/work/*/localization/eng/*.json`
 `[x]` はキーが揃い、英語と異なる値になったファイル。固有名詞など英日同一で正しい値は、完了時に手動確認する。
 
@@ -13,7 +13,7 @@
 - [ ] `Gremlins/localization/jpn/cards.json` — 79/162 翻訳判定、欠落 83、英語のまま 0
 - [ ] `Guardian/localization/jpn/cards.json` — 73/167 翻訳判定、欠落 94、英語のまま 0
 - [ ] `Hermit/localization/jpn/cards.json` — 162/184 翻訳判定、欠落 22、英語のまま 0
-- [ ] `Hexaghost/localization/jpn/cards.json` — 65/200 翻訳判定、欠落 135、英語のまま 0
+- [ ] `Hexaghost/localization/jpn/cards.json` — 163/200 翻訳判定、欠落 35、英語のまま 2
 - [ ] `SlimeBoss/localization/jpn/cards.json` — 74/159 翻訳判定、欠落 85、英語のまま 0
 - [ ] `Snecko/localization/jpn/cards.json` — 78/182 翻訳判定、欠落 104、英語のまま 0
 
