@@ -1,6 +1,6 @@
 # 翻訳対象ファイル一覧
 
-最終集計: 2026-07-05 05:52 +09:00
+最終集計: 2026-07-05 06:10 +09:00
 対象: `mods/Downfall/work/*/localization/eng/*.json`
 `[x]` はキーが揃い、英語と異なる値になったファイル。固有名詞など英日同一で正しい値は、完了時に手動確認する。
 
@@ -119,7 +119,7 @@
 - [x] `Hermit/localization/jpn/events.json` — jpnあり、2/2 翻訳判定
 - [x] `Hermit/localization/jpn/potions.json` — jpnあり、6/6 翻訳判定
 - [ ] `Hermit/localization/jpn/powers.json` — jpnあり、20/90 翻訳判定
-- [ ] `Hermit/localization/jpn/relics.json` — jpnあり、14/42 翻訳判定
+- [x] `Hermit/localization/jpn/relics.json` — jpnあり、42/42 翻訳判定
 - [x] `Hermit/localization/jpn/static_hover_tips.json` — jpn未作成、0/0 翻訳判定
 
 ### Hexaghost

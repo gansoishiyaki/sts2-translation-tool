@@ -5,22 +5,22 @@
 - Downfall PCKの展開、バックアップ、カードJSONのパッチ機能を実装済み。
 - Hermit `cards.json`: description 91件を翻訳・検証・Workshop PCKへ反映済み。
 - Hermitの小規模ファイル: `afflictions`、`card_keywords`、`card_modifiers`、`characters`、`events`、`potions` の翻訳原本を作成し、workへ適用済み。
-- Hermit `relics.json`: 42キーの翻訳原本を作成済み。workへの適用・検証は未完了。
+- Hermit `relics.json`: 42キーを翻訳し、workとWorkshop PCKへ適用済み。
+- Hermitの翻訳済み8ファイル（168キー）をWorkshop PCKへ反映済み。
+- patchは、翻訳原本が存在する複数の日本語JSONを一括反映できる。
 - 環境固有の絶対パスは、Git管理外の `LOCAL_PATHS.md` に記録済み。
 
 ## 次にやること
 
-1. `relics.json` を適用し、タグと動的変数を検証する。
-2. Hermit `powers.json`（90キー）を翻訳する。
-3. Hermit `ancients.json`（111キー）を翻訳する。
-4. 進捗ドキュメントを更新する。
-5. patchを複数JSON対応に拡張し、カード以外もPCKへ反映する。
-6. ゲーム内で用語と表示崩れを確認する。
+1. Hermit `powers.json`（90キー）を翻訳する。
+2. Hermit `ancients.json`（111キー）を翻訳する。
+3. 進捗ドキュメントを更新する。
+4. ゲーム内で用語と表示崩れを確認する。
 
 ## 再開コマンド
 
 ```powershell
-./tools/Apply-Translations.ps1 -Character Hermit -File relics
+./tools/Apply-Translations.ps1 -Character Hermit -File powers
 ./tools/Update-TranslationDocs.ps1
 ```
 
