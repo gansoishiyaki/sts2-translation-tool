@@ -2,6 +2,9 @@ function Get-ModContext {
     param([string] $Root, [string] $ModName)
 
     $configPath = Join-Path $Root 'config.json'
+    if (-not (Test-Path -LiteralPath $configPath -PathType Leaf)) {
+        throw "config.json not found. Copy config.example.json to config.json and update paths for your environment."
+    }
     $config = Read-JsonHashtable -Path $configPath
     if (-not $config.ContainsKey('mods') -or -not $config.mods.ContainsKey($ModName)) {
         throw "Mod '$ModName' is not defined in $configPath"
