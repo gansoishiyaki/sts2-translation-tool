@@ -1,0 +1,8 @@
+{
+  "HERMIT-BLACK_BILE.description": "[blue]{BruisePower:diff()}[/blue][gold]傷[/gold]を与える。",
+  "HERMIT-BLACK_BILE.title": "黒い胆汁",
+  "HERMIT-LIQUID_VOID.description": "[gold]廃棄パイル[/gold]からカード1枚を[gold]手札[/gold]に加える。\nこのターン、そのカードをコストなしでプレイできる。",
+  "HERMIT-LIQUID_VOID.title": "液状の虚無",
+  "HERMIT-TONIC.description": "[blue]{RuggedPower:diff()}[/blue][gold]不屈[/gold]を得る。",
+  "HERMIT-TONIC.title": "トニック"
+}

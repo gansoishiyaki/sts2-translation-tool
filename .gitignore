@@ -1,0 +1,6 @@
+mods/*/extracted/
+mods/*/work/
+mods/*/output/
+mods/*/backup/
+mods/*/logs/
+LOCAL_PATHS.md

@@ -1,0 +1,16 @@
+{
+  "HERMIT-HERMIT.aromaPrinciple": "[sine][blue]……火薬の匂い……[/blue][/sine]",
+  "HERMIT-HERMIT.banter.alive.endTurnPing": "チク、タク……",
+  "HERMIT-HERMIT.banter.dead.endTurnPing": "……",
+  "HERMIT-HERMIT.cardsModifierDescription": "報酬やショップにハーミットのカードが出現するようになる。",
+  "HERMIT-HERMIT.cardsModifierTitle": "ハーミットのカード",
+  "HERMIT-HERMIT.description": "遠い地から来た、孤独な不死のガンスリンガー。\n逃れられない過去の亡霊に取り憑かれている。",
+  "HERMIT-HERMIT.eventDeathPrevention": "まだだ……まだ、やり残したことがある……",
+  "HERMIT-HERMIT.goldMonologue": "[sine]この金があれば……弾薬を買える……[/sine]",
+  "HERMIT-HERMIT.possessiveAdjective": "彼の",
+  "HERMIT-HERMIT.pronounObject": "彼",
+  "HERMIT-HERMIT.pronounPossessive": "彼の",
+  "HERMIT-HERMIT.pronounSubject": "彼",
+  "HERMIT-HERMIT.title": "ハーミット",
+  "HERMIT-HERMIT.titleObject": "ハーミット"
+}

@@ -1,0 +1,15 @@
+{
+  "steam": {
+    "workshop": "D:/SteamLibrary/steamapps/workshop/content"
+  },
+  "gdre": {
+    "exe": "C:/Tools/GDRE/gdre_tools.exe"
+  },
+  "mods": {
+    "Downfall": {
+      "appId": "2868840",
+      "workshopId": "3747508091",
+      "pckName": "Downfall.pck"
+    }
+  }
+}

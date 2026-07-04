@@ -1,0 +1,12 @@
+{
+  "HERMIT-BOUNTY.description": "通常の敵：[blue]15[/blue]ゴールド。\nエリート：[blue]40[/blue]ゴールド。\nボス：[blue]100[/blue]ゴールド。",
+  "HERMIT-BOUNTY.title": "賞金",
+  "HERMIT-CONCENTRATE.description": "このターン、次にプレイする[gold]デッド-オン[/gold]カードは、位置にかかわらず効果を発動する。",
+  "HERMIT-CONCENTRATE.title": "集中",
+  "HERMIT-DEADON.description": "デッド-オンカードが手札の中央にある場合、追加効果が発動する。",
+  "HERMIT-DEADON.title": "デッド-オン",
+  "HERMIT-DEFEND.description": "「防御」を名前に含むカード。",
+  "HERMIT-DEFEND.title": "防御",
+  "HERMIT-STRIKE.description": "「ストライク」を名前に含むカード。",
+  "HERMIT-STRIKE.title": "ストライク"
+}
